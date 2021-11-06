@@ -1,0 +1,6 @@
+# > 北京停机本地模式需代理域名
+DOMAIN-SUFFIX,kwaicdn.com
+DOMAIN-SUFFIX,yximgs.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN,tbfile.izuiyou.com
