@@ -1,8 +1,14 @@
 # > 北京停机本地模式需代理域名
+#快手直播、短视频和图片
 #DOMAIN-SUFFIX,kwaicdn.com
 #DOMAIN-SUFFIX,yximgs.com
+#抖音直播和头像
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinpic.com
+#最右保存图片和动图
 DOMAIN,tbfile.izuiyou.com
 DOMAIN,file.izuiyou.com
+#微信视频号直播
 DOMAIN,voipfinderliveplay.wxqcloud.qq.com
+#知乎视频
+DOMAIN,m-cloud.zhihu.com
