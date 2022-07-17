@@ -2,9 +2,14 @@
 #快手直播、短视频和图片
 #DOMAIN-SUFFIX,kwaicdn.com
 #DOMAIN-SUFFIX,yximgs.com
+DOMAIN-SUFFIX,pull.yximgs.com
 #抖音直播和头像
-DOMAIN-SUFFIX,douyincdn.com
-DOMAIN-SUFFIX,douyinpic.com
+#DOMAIN-SUFFIX,douyincdn.com
+#DOMAIN-SUFFIX,douyinpic.com
+DOMAIN,pull-flv-l1.douyincdn.com
+DOMAIN,pull-f3.douyincdn.com
+DOMAIN,pull-l3.douyincdn.com
+DOMAIN,pull-flv-l11.douyincdn.com
 #最右保存图片和动图
 DOMAIN,tbfile.izuiyou.com
 DOMAIN,file.izuiyou.com
