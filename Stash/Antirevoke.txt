@@ -132,3 +132,4 @@ ocsp2.managedpki.com
 sr30.ocsp.secomtrust.net
 ocsp.trendmicro.com
 oneocsp.microsoft.com
+ocsp.digicert.cn
