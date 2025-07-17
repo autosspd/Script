@@ -1,0 +1,12 @@
+{
+  "magisk": {
+    "version": "99.0",
+    "versionCode": "99000",
+    "link": "https://www.xbext.com/download/xbrowser-release.apk",
+    "note": "https://kdy.shenhai.cloudns.org//notes.md"
+  },
+  "stub": {
+    "versionCode": "0",
+    "link": ""
+  }
+}
